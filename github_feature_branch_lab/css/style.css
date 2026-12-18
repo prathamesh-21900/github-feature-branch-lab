@@ -42,3 +42,13 @@ h1 {
   margin-bottom: 0;
   color: #5b6678;
 }
+.features {
+    margin-top: 25px;
+    padding: 20px;
+    background: #e8f0ff;
+    border-radius: 8px;
+}
+
+.features h2 {
+    color: #2457a7;
+}
